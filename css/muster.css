@@ -1,0 +1,28 @@
+selector {
+property: valu;
+propertytwo: valu;
+}
+
+p{
+    color:gray;
+     font-size: 40px;
+}
+.spacil {
+    color: green;}
+    p{
+        color: black;
+    }
+    p{
+        color: burlywood;
+    }
+    .-test1{
+        color: blueviolet;
+    }
+    div{
+        background-color: brown;     /* color name */
+        background-color: rgb(100, 100, 50);
+        background-image: url("");
+        background-repeat: repeat;
+        background-image: 
+        {\Users\COMPU ZETA\Downloads;
+    }
